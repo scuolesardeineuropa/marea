@@ -1,0 +1,83 @@
+/* Sito del progetto Erasmus+ KA240-SCH MAREA. Colori del tema "MAREA EU" delle presentazioni. */
+:root {
+  --navy: #1B2A4E; --blu: #003399; --giallo: #FFCC00; --azzurro: #EAF0FB;
+  --grigio: #5F6F92; --testo: #1f2933; --bordo: #d5dcea; --bianco: #fff;
+  --larghezza: 1100px;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Corbel, "Segoe UI", Calibri, "Helvetica Neue", Arial, sans-serif;
+  font-size: 18px; line-height: 1.6; color: var(--testo); background: var(--bianco); }
+a { color: var(--blu); }
+a:focus-visible { outline: 3px solid var(--giallo); outline-offset: 2px; }
+.salta { position: absolute; left: -9999px; }
+.salta:focus { left: 1rem; top: 1rem; background: var(--giallo); color: var(--navy); padding: .5rem 1rem; z-index: 10; }
+
+/* testata */
+.testata__fascia { background: var(--bianco); border-bottom: 1px solid var(--bordo); }
+.loghi { max-width: var(--larghezza); margin: 0 auto; padding: .75rem 1.25rem;
+  display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; }
+.loghi img { height: 80px; width: auto; }
+.testata__barra { max-width: var(--larghezza); margin: 0 auto; padding: .9rem 1.25rem;
+  display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+.marchio { font-weight: 700; font-size: 1.5rem; color: var(--navy); text-decoration: none; letter-spacing: .06em; }
+.marchio span { font-weight: 400; font-size: 1rem; color: var(--grigio); letter-spacing: 0; margin-left: .5rem; }
+.testata nav { margin-left: auto; }
+.testata nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1rem; }
+.testata nav a { text-decoration: none; color: var(--navy); }
+.testata nav a[aria-current="page"] { border-bottom: 3px solid var(--giallo); }
+.lingue { display: flex; gap: .25rem; }
+.lingue a { text-decoration: none; color: var(--navy); padding: .2rem .55rem; border: 1px solid var(--bordo); border-radius: 4px; font-size: .9rem; }
+.lingue a[aria-current="true"] { background: var(--navy); color: var(--bianco); border-color: var(--navy); }
+
+/* eroe */
+.eroe { background: linear-gradient(160deg, var(--navy) 0%, var(--blu) 100%); color: var(--bianco); }
+.eroe__interna { max-width: var(--larghezza); margin: 0 auto; padding: 3.5rem 1.25rem 1.5rem; }
+.occhiello { margin: 0; color: var(--giallo); font-size: .95rem; letter-spacing: .04em; }
+.eroe h1 { margin: .2rem 0 0; font-size: clamp(3.5rem, 10vw, 6.5rem); line-height: 1; letter-spacing: .12em; }
+.eroe__nome { font-size: 1.25rem; max-width: 40rem; margin: .8rem 0 2rem; }
+.sponde { display: flex; justify-content: space-between; font-weight: 700; font-size: 1.1rem; letter-spacing: .05em; text-transform: uppercase; }
+.onda { display: block; width: 100%; height: auto; }
+
+.avviso { max-width: var(--larghezza); margin: 1.5rem auto 0; padding: .9rem 1.25rem; background: #fff8d6; border-left: 6px solid var(--giallo); }
+
+/* blocchi */
+.blocco { max-width: var(--larghezza); margin: 0 auto; padding: 2.5rem 1.25rem 0; }
+.blocco h2 { color: var(--blu); font-size: 1.8rem; margin: 0 0 1rem; }
+.introduzione { font-size: 1.15rem; max-width: 52rem; }
+.due-sponde { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 1.5rem; }
+.sponda { background: var(--azzurro); border-top: 6px solid var(--blu); padding: 1.25rem 1.5rem; }
+.sponda h3 { margin: 0 0 .5rem; color: var(--navy); font-size: 1.35rem; }
+.sponda p { margin: .3rem 0; }
+.schede { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+.schede li { border: 1px solid var(--bordo); border-radius: 6px; padding: 1.1rem 1.3rem; }
+.schede h3 { margin: 0 0 .4rem; color: var(--navy); font-size: 1.1rem; }
+.schede p { margin: 0; }
+
+/* piede */
+.piede { margin-top: 3.5rem; background: var(--azzurro); border-top: 1px solid var(--bordo); font-size: .95rem; }
+.piede__interna { max-width: var(--larghezza); margin: 0 auto; padding: 1.75rem 1.25rem 0; display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; }
+.piede h2 { font-size: 1rem; color: var(--navy); margin: 0 0 .5rem; }
+.piede ul { margin: 0; padding-left: 1.1rem; }
+.piede__ue { display: block; padding-bottom: 1.75rem; }
+.piede__ue .loghi { padding: 1rem 0; margin: 0; }
+.disclaimer { font-size: .85rem; color: var(--grigio); margin: 0; }
+
+/* pagina di scelta della lingua */
+.ponte { min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(160deg, var(--navy) 0%, var(--blu) 100%); color: var(--bianco); text-align: center; }
+.ponte main { padding: 2rem 1.25rem; }
+.ponte__titolo { font-size: clamp(4rem, 14vw, 8rem); letter-spacing: .14em; margin: 0; line-height: 1; }
+.ponte__sponde { color: var(--giallo); font-size: 1.3rem; letter-spacing: .08em; text-transform: uppercase; margin: .5rem 0 2.5rem; }
+.scelte { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2.5rem; }
+.scelta { display: flex; flex-direction: column; min-width: 190px; padding: 1rem 1.5rem; background: var(--bianco);
+  color: var(--navy); text-decoration: none; border-radius: 6px; border-bottom: 5px solid var(--giallo); }
+.scelta strong { font-size: 1.3rem; }
+.scelta span { font-size: .95rem; color: var(--grigio); }
+.scelta:hover { background: var(--azzurro); }
+.ponte .loghi { justify-content: center; background: var(--bianco); border-radius: 6px; padding: 1rem 1.5rem; }
+
+@media (max-width: 700px) {
+  .due-sponde, .piede__interna { grid-template-columns: 1fr; }
+  .testata nav { margin-left: 0; }
+  .loghi img { height: 56px; }
+}
